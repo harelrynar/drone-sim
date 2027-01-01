@@ -17,4 +17,4 @@ python3 -m http.server 8000
 
 ואז לפתוח את http://localhost:8000. אין שלב בנייה. דרך קובץ ישיר (`file://`) זה לא יעבוד.
 
-משתמש ב-[three.js](https://threejs.org) (רישיון MIT, ראו `lib/LICENSE-three.txt`).
+משתמש ב-[three.js](https://threejs.org) (רישיון MIT, ראו `v3/lib/LICENSE-three.txt`).
